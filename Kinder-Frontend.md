@@ -1,5 +1,3 @@
-# Welcome to the Kinder-Frontend wiki!
-
 A practiced frontend project with vue3 and typescript
 
 Using Vue3, jest, cypress* 
